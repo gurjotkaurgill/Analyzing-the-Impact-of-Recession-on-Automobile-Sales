@@ -1,5 +1,5 @@
 # Analyzing-the-Impact-of-Recession-on-Automobile-Sales
-Data visualization and dashboards project - Part of IBM Data Analyst course
+Data visualization and dashboards project - Part of IBM Data Analyst course <br>
 [Project Overview](https://www.coursera.org/learn/python-for-data-visualization/supplement/kwqQF/final-project-overview) <br>
 [IBM Data Analyst Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-analyst)
 
