@@ -5,7 +5,7 @@ Data visualization and dashboards project - Part of IBM Data Analyst course <br>
 
 ## Scenario:
 **Data Visualization** <br>
-You have been hired by XYZAutomotives as a data scientist. Your first task is to analyze the historical data and give the company directors insights on how the sales were affected during times of recession. You will provide a number of charts/plots to visualize the data and make it easy for the directors to understand your analysis. <br>
+You have been hired by XYZAutomotives as a data scientist. Your first task is to analyze the historical data and give the company directors insights on how the sales were affected during times of recession. You will provide a number of charts/plots to visualize the data and make it easy for the directors to understand your analysis. <br> <br>
 **Creating dashboards and adding customizations to the dashboards** <br>
 The directors of XYZAutomobiles have requested a dashboard to be developed so they can drill into the data in more detail for specific years or by different categories. Your second task is to create a suitable dashboard and add in user interactions so that the directors can select the data they want to review without the need to request new plots.
 
@@ -41,12 +41,12 @@ By examining various factors mentioned above from the dataset, the aim is to gai
 
 ## This Project is completed in 2 Parts:
 ### Part 1: Create visualizations using Matplotlib, Seaborn & Folium
-**Objective**
+**Objective** <br>
 The objective of this part of the Final Assignment is to analyze the historical trends in automobile sales during recession periods. The goal is to provide insights into how the sales of XYZAutomotives, a company specializing in automotive sales, were affected during times of recession.
 In this lab I created visualizations using Matplotlib, Seaborn, Pandas.
 
 ### Part 2: Create Dashboard using Plotly and Dash
-**Objective**
+**Objective** <br>
 The objective of this part of the Final assignment is to create dashboards to contain my plots and charts and to provide the directors with the ability to select a particular report or a period of time so they can discuss the data in detail.
 In this lab I created dashboards using Dash and Plotly and then added user-interactions to my dashboards.
 - Part 1: Create Visualizations using Matplotlib, Seaborn & Folium
