@@ -1,13 +1,17 @@
 # Analyzing-the-Impact-of-Recession-on-Automobile-Sales
-Data visualization project - Part of IBM Data Analyst course
-[Project Overview](https://www.coursera.org/learn/python-for-data-visualization/supplement/kwqQF/final-project-overview)
+Data visualization and dashboards project - Part of IBM Data Analyst course
+[Project Overview](https://www.coursera.org/learn/python-for-data-visualization/supplement/kwqQF/final-project-overview) <br>
 [IBM Data Analyst Professional Certificate](https://www.coursera.org/professional-certificates/ibm-data-analyst)
 
 ## Scenario:
+**Data Visualization**
 You have been hired by XYZAutomotives as a data scientist. Your first task is to analyze the historical data and give the company directors insights on how the sales were affected during times of recession. You will provide a number of charts/plots to visualize the data and make it easy for the directors to understand your analysis.
+**Creating dashboards and adding customizations to the dashboards**
+The directors of XYZAutomobiles have requested a dashboard to be developed so they can drill into the data in more detail for specific years or by different categories. Your second task is to create a suitable dashboard and add in user interactions so that the directors can select the data they want to review without the need to request new plots.
 
 ## About the dataset
-In this assignment you will be presented with various questions for analysing data to understand the historical trends in automobile sales during recession periods.
+The data used in this lab has been artificially created. No real data has been used.
+In this assignment, there are various questions for analyzing data to understand the historical trends in automobile sales during recession periods.
 - recession period 1 - year 1980
 - recession period 2 - year 1981 to 1982
 - recession period 3 - year 1991
@@ -33,20 +37,17 @@ A value less than 1 suggests lower-than-average sales due to seasonal slowdowns.
 - Month: Month of the observation extracted from Date.
 - Year: Year of the observation extracted from Date.
 
-By examining various factors mentioned above from the dataset, you aim to gain insights into how recessions impact automobile sales for your company.
+By examining various factors mentioned above from the dataset, the aim is to gain insights into how recessions impact automobile sales for the company.
 
-## This Project will be completed in 2 Parts:
+## This Project is completed in 2 Parts:
 ### Part 1: Create visualizations using Matplotlib, Seaborn & Folium
 **Objective**
 The objective of this part of the Final Assignment is to analyze the historical trends in automobile sales during recession periods. The goal is to provide insights into how the sales of XYZAutomotives, a company specializing in automotive sales, were affected during times of recession.
-In this lab you will create visualizations using Matplotlib, Seaborn, Pandas.
+In this lab I created visualizations using Matplotlib, Seaborn, Pandas.
 
 ### Part 2: Create Dashboard using Plotly and Dash
 **Objective**
-The objective of this part of the Final assignment is to create dashboards to contain your plots and charts and to provide the directors with the ability to select a particular report or a period of time so they can discuss the data in detail.
-In this lab you will create dashboards using Dash and Plotly and then add user-interactions to your dashboards.
-
-**Creating dashboards and adding customizations to the dashboards**
-The directors of XYZAutomobiles have requested a dashboard to be developed so they can drill into the data in more detail for specific years or by different categories. Your second task is to create a suitable dashboard and add in user interactions so that the directors can select the data they want to review without the need to request new plots.
+The objective of this part of the Final assignment is to create dashboards to contain my plots and charts and to provide the directors with the ability to select a particular report or a period of time so they can discuss the data in detail.
+In this lab I created dashboards using Dash and Plotly and then added user-interactions to my dashboards.
 - Part 1: Create Visualizations using Matplotlib, Seaborn & Folium
 - Part 2: Create Dashboard using Plotly and Dash
